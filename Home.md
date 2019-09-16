@@ -1,5 +1,6 @@
 准备工作
-配置环境变量
+配置环境变量  / -/ -/setup.bash
+
 1.创建工作空间
 $ mkdir -p ~
 $ catkin_make
