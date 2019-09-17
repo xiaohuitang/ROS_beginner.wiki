@@ -17,3 +17,5 @@ $ catkin_make
 5.
 
 运行时候需要打开roscore，因为运行roscore=运行ros所需的服务（像打开总电闸）https://www.diigo.com/user/bazie0320 查看nodes中的最下面的标签
+
+
